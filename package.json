@@ -42,7 +42,7 @@
   "devDependencies": {
     "@svgr/webpack": "^8.1.0",
     "dedent": "^1.7.2",
-    "globby": "16.2.4",
+    "globby": "17.0.0",
     "inquirer": "^14.3.1",
     "next-remote-watch": "^2.0.0",
     "socket.io": "^4.8.4",
